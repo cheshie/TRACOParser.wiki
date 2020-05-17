@@ -13,6 +13,9 @@ Run the code below:
 
 To create a .cu file, functions have been created that build elementary part code such as : 
 
+[Code building functions](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/Code-building-functions)
+``
+
 ### building_for - function to create loop for:
 
 `    def building_for(variable, condition, start, step, stop, inside=''):`  
