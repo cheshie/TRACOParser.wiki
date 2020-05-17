@@ -78,7 +78,13 @@ Description of the function arguments :
 * typedef - definition typedef
 * param - parameters taken by the function
 
+Test building_for functions :
 
+`self.file.writelines( self.creating_function(typesVariables[0], functions[1], '', '') + "\n")`
+
+Result :
+
+``void main() {{``
 
 ***
 
