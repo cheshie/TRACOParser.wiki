@@ -148,3 +148,11 @@ Result :
 Description of the function arguments :
 * type - variable type
 * name - variable name
+
+Test building_for functions :
+
+`self.lt_or_gt(1, 10)`
+
+Result :
+
+`<`
