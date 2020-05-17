@@ -101,6 +101,19 @@ Description of the function arguments :
 * first_dim - first dimension of the array
 * second_dim - second dimension of the array
 
+Description of the function arguments :
+* returnType - return variable type
+* function name
+* typedef - definition typedef
+* param - parameters taken by the function
+
+Test building_for functions :
+
+`self.creating_two_dimensional_array('', instr3['var'], 'i', 'j') + "=" + instr3['val'] + ";\n\t"`
+
+Result :
+
+`int A[i][j] = 8;`
 
 ***
 ### creating_one_dimensional_array - function to create array
@@ -114,6 +127,14 @@ Description of the function arguments :
 * name - array name
 * first_dim - first dimension of the array
 * typedef - definition typedef
+
+Test building_for functions :
+
+`self.creating_one_dimensional_array('', instr3['var'], 'i') + "=" + instr3['val'] + ";\n\t"`
+
+Result :
+
+`int A[0] = 8;`
 
 ***
 ### lt_or_gt - function for determining the sign "less than" or "greater than"
