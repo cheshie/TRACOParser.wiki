@@ -66,3 +66,46 @@ Result :
 `int x;`
 
 ***
+### creating_function - function to create function
+    # returnType - return variable type
+    # name - function name
+    # typedef - definition typedef
+    # param - parameters taken by the function
+    @staticmethod
+    def creating_function(returnType, name, typedef='', param=''):
+        logger.info("Building func")
+        return f"{typedef} {returnType} {name}({param}) {{ "
+
+***
+
+### creating_two_dimensional_array - function to create two dimensional array
+    # type - array type
+    # name - array name
+    # first_dim - first dimension of the array
+    # second_dim - second dimension of the array
+    @staticmethod
+    def creating_two_dimensional_array(type, name, first_dim, second_dim):
+        logger.info("Building array two dim")
+        return f"{type} {name}[{first_dim}][{second_dim}]"
+
+***
+### creating_one_dimensional_array - function to create array
+    # type - array type
+    # name - array name
+    # first_dim - first dimension of the array
+    # typedef - definition typedef
+    @staticmethod
+    def creating_one_dimensional_array(type, name, first_dim, typedef=''):
+        logger.info("Building array one dim")
+        return f"{typedef} {type} {name}[{first_dim}]"
+
+***
+### lt_or_gt - function for determining the sign "less than" or "greater than"
+    # type - variable type
+    # name - variable name
+    @staticmethod
+    def lt_or_gt(startValue, endValue):
+        if startValue < endValue:
+            return '<'
+        else:
+            return '>'
