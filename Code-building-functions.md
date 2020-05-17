@@ -44,3 +44,25 @@ Test declaration_variable_with_value functions :
 Result : 
 
 `int h = N;`
+
+***
+### declaration_variable - function to create variable
+
+`    def declaration_variable(type, name):`  
+        `logger.info("Building var without val")`  
+        `return f"{type} {name}"`
+
+Description of the function arguments :
+* type - variable type
+* name - variable name
+
+Test declaration_variable functions : 
+
+`self.file.writelines("\t" + self.declaration_variable(
+                        variable['type'], variable['name']) + ";")`
+
+Result : 
+
+`int x;`
+
+***
