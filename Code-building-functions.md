@@ -23,3 +23,12 @@ Result :
 `	for(j = 0; j < N; j = j + 1) {   `  
 		    `    d_A[threadIdx.x][j] = 8;`  
 	 `}`
+
+***
+### declaration_variable_with_value - function to create variable with value
+
+
+Description of the function arguments :
+* type - variable type
+* name - variable name
+* value - init value
