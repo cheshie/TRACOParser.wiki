@@ -26,6 +26,7 @@ Firstly, we declare Parser object, by pointing to the example file and its varia
 The following example implements embedded pragma instruction - here the second for is marked as parallel
 
 Input file looks as follows: 
+
 ![Example 1](https://github.com/PrzemyslawSamsel/TRACOParser/blob/master/img/Example_more_loop2.png)
 
 In order to parse this example, run the following code: 
@@ -47,6 +48,7 @@ Similarly, we passed path to the generated file and file with declaration of its
 Just another example, this time with many embedded for instructions.
 
 Input file looks as follows: 
+
 ![Example 3](https://github.com/PrzemyslawSamsel/TRACOParser/blob/master/img/Example_more_doitgen.png)
 
 In order to parse this example, run the following code: 
