@@ -57,26 +57,26 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 As discussed previously, *readfile()* returns a parser file structure: 
  ```python
- File_struct(variables={'N': 5, 'A': {'name': 'A', 'size': (5, 5)}}, instructions=['pragma', <Parser.Constructions.Constructions object at 0x000001A1D41A9EE0>])
+ File_struct(variables={'N': 5, 'A': {'name': 'A', 'size': (5, 5)}}, instructions=[<Parser.Constructions.Constructions object at 0x000001A1D41A9EE0>])
 ```
-We see two variable declared in a file - 'N' of value 5 and an array ('A') of size [5][5]. As for this part of the task, these variable are only hardcoded for the testing purposes, but this will change in the future and so will this section. As for now, we got also some instructions in the other field of file structure. First one is well known (**pragma**), but what is the other? Lets check this out using old good friend *dir()* which tells us some info about given object:
+We see two variables declared in a file - 'N' of value 5 and an array ('A') of size [5][5]. As for this part of the task, these variable are only hardcoded for the testing purposes, but this will change in the future and so will this section. As for now, we got also some instructions in the other field of file structure. Lets check this list out using old good friend *dir()* which tells us some info about given object:
 ```python
->>> dir(ps.file_structure.instructions[1])
+>>> dir(ps.file_structure.instructions[0])
 ['Constr', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'eval_for', 'eval_pragma', 'method']
 ```
 As we can see, a lot of python dunder methods, which aren't particularly interesting in our case. We see some objects like 'eval_for', 'eval_pragma', or 'method' but let's just leave them for now (they are discussed in **Structure** section). What should catch your attention is 'Constr'. What it is? let's see: 
 ```python
->>> ps.file_structure.instructions[1].Constr
+>>> ps.file_structure.instructions[0].Constr
 for_n(init={'name': 'i', 'value': 0}, end_condition={'var': 'i', 'value': 4}, increment={'var': 'i', 'inc': 1}, instructions=[{'var': 'A', 'index': '[i][j]', 'val': '5', 'original_line': 'A[i][j] = 5;'}, <Parser.Constructions.Constructions object at 0x000001A1D41A9F40>], is_parallel=True, original_line='for(i=0; i<N; i++)')
 >>>
 ```
 We see a lot of interesting information going on here, don't we? We know now that we deal with 'FOR' instruction, we know its parameters, and we know a list of instructions that are being executed inside this FOR. Apparently, in this case its an variable assignment (Python dict), and next element in the list of instructions is another Constructions object. We will leave exploring that object to the reader. Lastly, there are Python functions which will help you determining type of object you deal with. Let's see'em in action: 
 ```python
 >>> from Parser.Constructions import Constructions
->>> isinstance(ps.file_structure.instructions[1], Constructions)
+>>> isinstance(ps.file_structure.instructions[0], Constructions)
 True
 >>>
->>> hasattr(ps.file_structure.instructions[1], 'Constr')
+>>> hasattr(ps.file_structure.instructions[0], 'Constr')
 True
 >>>
 ```
