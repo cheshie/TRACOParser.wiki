@@ -39,7 +39,7 @@ In order to parse this example, run the following code:
 ```
 
 
-Similarly, we passed path to the generated file and file with declaration of its variables. As highlighted below, second FOR is marked as parallel: 
+Similarly, we passed path to the generated file and file with declaration of its variables. As highlighted below, second FOR is marked as parallel (because of **pragma** instruction above): 
 
 ![Example 2](https://github.com/PrzemyslawSamsel/TRACOParser/blob/master/img/Example_more_OUT_loop2.png)
 
