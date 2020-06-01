@@ -27,14 +27,32 @@ File_struct(
     instructions=[
         'pragma', 
         <Parser.Constructions.Constructions object at 0x105c54590> -> for_n(
-            init={'name': 'i', 'value': 0}, 
-            end_condition={'var': 'i', 'value': 'N- 1'}, 
-            increment={'var': 'i', 'inc': 1}, 
+            init={
+                'name': 'i', 
+                'value': 0
+            }, 
+            end_condition={
+                'var': 'i', 
+                'value': 'N- 1'
+            }, 
+            increment={
+                 'var': 'i', 
+                 'inc': 1
+            }, 
             instructions=[
                 <Parser.Constructions.Constructions object at 0x105c54550> -> for_n(
-                    init={'name': 'j', 'value': 0}, 
-                    end_condition={'var': 'j', 'value': 'N- 1'}, 
-                    increment={'var': 'j', 'inc': 1}, 
+                    init={
+                        'name': 'j', 
+                        'value': 0
+                    }, 
+                    end_condition={
+                        'var': 'j', 
+                        'value': 'N- 1'
+                    }, 
+                    increment={
+                        'var': 'j', 
+                        'inc': 1
+                    }, 
                     instructions=[
                         {
                             'var': 'A', 
