@@ -9,7 +9,7 @@ for(i = 0; i < r1; i++)
         }
 ```
 
-The structure of the object obtained after parsing example no. 1 has the following form:
+The structure of the object obtained after parsing example no. 2 has the following form:
 
 ```
 File_struct(
