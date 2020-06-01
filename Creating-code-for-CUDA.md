@@ -69,3 +69,7 @@ The function `building_main()` is responsible for body. The part of the program 
                                                                         '', variable['name'],
                                                                         'i') + "=" + self.creating_one_dimensional_array(
                                                                         '',  variable['name'], 'i-1') + " + c1;\n\t") + "\n")
+
+
+***
+
