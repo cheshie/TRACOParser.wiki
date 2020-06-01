@@ -18,6 +18,8 @@
 
 - [FileBuilder basic usage examples](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/FileBuilder-basic-usage-examples)
 
+- [FileBuilder more usage examples](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/FileBuilder-more-usage-examples)
+
 ### Market analysis of available tools:
 
 - [Analyse of existing products](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/Analyse-of-existing-products)
