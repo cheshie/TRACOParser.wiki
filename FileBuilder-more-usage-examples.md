@@ -120,6 +120,10 @@ File_struct(
     ]
 )
 ```
+Each of next nesting level instructions is new Construction class object. Building method implement the constant things inside the CUDA file. Inside logic builder function, all levels of nesting objects have checked. Next appropriate parameters were forwarded to file building methods.
+
+Generated CUDA file
+File which was created with FileBuilder class was presented below:
 
 ``` cuda
 #include <iostream>
