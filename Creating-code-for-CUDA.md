@@ -25,7 +25,7 @@ The file FileBuilder.p is divided into three parts :
 
 
 each function as the name suggests is responsible for building individual parts of code.
-
+## `building_headres()`
 The function `building_headres()` is responsible for inclusion of appropriate libraries and create variables to be used in the programme. The variables are generated from the parser object that contains the object variables :
 
   ```if self.phrase.variables:
@@ -39,10 +39,11 @@ The function `building_headres()` is responsible for inclusion of appropriate li
                         self.file.write("[{0}]".format(self.phrase.variables[dist]['size'][elem]))
             self.file.writelines('\n')
 ```
+## `building_kernel()`
 The function `building_kernel()` is responsible for building kernel. This is the part of the program that will be created on the graphics card. The function contains variables, conditions etc.
 
 ***
-
+##  `building_kmain()`
 The function `building_main()` is responsible for body. The part of the program that is responsible for :
 * creating arrays, 
 * allocating a continuous memory block,
@@ -69,7 +70,10 @@ The function `building_main()` is responsible for body. The part of the program 
                                                                         '', variable['name'],
                                                                         'i') + "=" + self.creating_one_dimensional_array(
                                                                         '',  variable['name'], 'i-1') + " + c1;\n\t") + "\n")
-
+```
 
 ***
 
+
+## Output :
+After he does the` main.py`,  as output we get the file  extension cuda
