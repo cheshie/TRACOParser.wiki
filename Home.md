@@ -16,6 +16,8 @@
 
 - [Creating code for CUDA](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/Creating-code-for-CUDA)
 
+- [FileBuilder basic usage examples](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/FileBuilder-basic-usage-examples)
+
 ### Market analysis of available tools:
 
 - [Analyse of existing products](https://github.com/PrzemyslawSamsel/TRACOParser/wiki/Analyse-of-existing-products)
